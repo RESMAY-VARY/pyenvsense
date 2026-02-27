@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyenvsense"
+version = "0.1.0"
+description = "Environment-aware download + diagnostics for restricted Python runtimes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Laura Cruz" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/YOUR_GITHUB/pyenvsense"
+Issues = "https://github.com/YOUR_GITHUB/pyenvsense/issues"
+
+[project.scripts]
+pyenvsense = "pyenvsense.cli:main"

@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/pyenvsense/__init__.py
+src/pyenvsense/cli.py
+src/pyenvsense/core.py
+src/pyenvsense/providers.py
+src/pyenvsense.egg-info/PKG-INFO
+src/pyenvsense.egg-info/SOURCES.txt
+src/pyenvsense.egg-info/dependency_links.txt
+src/pyenvsense.egg-info/entry_points.txt
+src/pyenvsense.egg-info/top_level.txt
+tests/test_core.py

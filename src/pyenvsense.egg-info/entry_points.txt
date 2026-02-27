@@ -1,0 +1,2 @@
+[console_scripts]
+pyenvsense = pyenvsense.cli:main
