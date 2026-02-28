@@ -13,8 +13,8 @@ authors = [{ name = "Laura Cruz" }]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/YOUR_GITHUB/pyenvsense"
-Issues = "https://github.com/YOUR_GITHUB/pyenvsense/issues"
+Homepage = "https://github.com/RESMAY-VARY/pyenvsense"
+Issues = "https://github.com/RESMAY-VARY/pyenvsense/issues"
 
 [project.scripts]
 pyenvsense = "pyenvsense.cli:main"
